@@ -22,7 +22,7 @@ bash
 python main.py
 
 
-# Feedbacks
+# Feedback
 I have replaced the original files with the modified version.
 Overall:
 - Very clear project, splitting the logic (passgen.py - which I have replaced with the entry.py) with the main.py.
