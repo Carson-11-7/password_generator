@@ -22,12 +22,12 @@ bash
 python main.py
 
 
-Feedbacks
+# Feedbacks
 Overall:
 - Very clear project, splitting the logic (passgen.py - which I have replaced with the entry.py) with the main.py.
 - Having one character in each type is a solid approach, the flow is easy to follow.
 - Main issue are just crash handling and security. I have added solutions for crash attempts.
-Suggestion:
+# Suggestion:
 - Random is good but isn't meant for password and is quite predictable. Secrets.choice() and random.SystemRandom().shuffle() are better choices.
 - No maximum length. Typing a huge number makes the program freeze. Add an upper limit.
 - The password is visible while typing 
