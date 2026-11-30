@@ -23,6 +23,7 @@ python main.py
 
 
 # Feedbacks
+I have replaced the original files with the modified version.
 Overall:
 - Very clear project, splitting the logic (passgen.py - which I have replaced with the entry.py) with the main.py.
 - Having one character in each type is a solid approach, the flow is easy to follow.
