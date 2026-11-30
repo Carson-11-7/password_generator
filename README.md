@@ -24,7 +24,7 @@ python main.py
 
 # Feedback
 I have replaced the original files with the modified version.
-Overall:
+Overall: 4/5
 - Very clear project, splitting the logic (passgen.py - which I have replaced with the entry.py) with the main.py.
 - Having one character in each type is a solid approach, the flow is easy to follow.
 - Main issue are just crash handling and security. I have added solutions for crash attempts.
@@ -35,3 +35,4 @@ Overall:
 - The Caesar cipher doesn't make the password stronger.
 - "0" is missing from the list of characters
 - Some spelling mistakes.
+  This is just a small project so no high expectation
